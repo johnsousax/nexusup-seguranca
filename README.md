@@ -1,5 +1,10 @@
 <div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/brand/nexusup-horizontal-negativo.svg">
+  <img src="docs/brand/nexusup-horizontal-cor.svg" alt="NexusUp" width="300">
+</picture>
+
 # NexusUp Segurança
 
 **Pentest autônomo com rastro de provas — a plataforma de análise de segurança da NexusUp.**
