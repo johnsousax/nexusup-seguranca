@@ -1,0 +1,27 @@
+NexusUp Segurança
+=================
+
+Este produto é um trabalho derivado, distribuído sob a GNU Affero General Public
+License v3.0 (veja o arquivo LICENSE). Ele reúne e adapta trabalho de:
+
+- ARTEX (projeto original / upstream)
+  Autumn-27  — https://github.com/Autumn-27
+  Copyright (c) os autores do ARTEX. Licenciado sob AGPL-3.0.
+
+- BaaRai/ARTEX (fork de engenharia — base deste repositório)
+  https://github.com/BaaRai/ARTEX
+  Licenciado sob AGPL-3.0.
+
+- jiwoochris/artex-global (fork de localização e defesa)
+  De onde vêm o pacote `detections/` e o módulo `selfupdate/`.
+  Licenciado sob AGPL-3.0.
+
+Adições e modificações da NexusUp:
+- Tradução completa da interface para Português (BR) (web/src/i18n/locales/pt.json
+  e registro em web/src/i18n/index.ts).
+- Identidade NexusUp (README, documentação).
+- Modelo de autorização de pentest (modelos/autorizacao-pentest.md).
+- Skill de operação.
+
+Como exige a AGPL-3.0, o código-fonte permanece disponível sob a mesma licença.
+A manutenção dos avisos de copyright acima e deste arquivo faz parte dos termos.
