@@ -18,7 +18,7 @@ export type Locale = "tr" | "en" | "zh-CN" | "pt";
 
 // Used when nothing is saved and the browser language is not one of LOCALES,
 // and for the static prerender, which has no browser.
-export const DEFAULT_LOCALE: Locale = "pt";
+export const DEFAULT_LOCALE: Locale = "en";
 
 export const LOCALES: { code: Locale; label: string }[] = [
   { code: "pt", label: "Português (BR)" },
