@@ -116,6 +116,11 @@ Guia completo de instalação e configuração: [`docs/README.upstream.md`](docs
 
 ---
 
+## 📄 Documentos do sistema
+
+- [NexusUp — Sistema Completo de Cibersegurança](NexusUp-Sistema-Completo.pdf) — o que cada sistema faz e como se conectam (uma frente só).
+- [NexusUp Reversa (REA) — Sistema](NexusUp-Reversa-Sistema.pdf) — tudo que a engenharia reversa faz e como se liga ao ARTEX.
+
 <div align="center">
 <sub>NexusUp Segurança · derivado de ARTEX (AGPL-3.0) · uso autorizado apenas</sub>
 </div>
